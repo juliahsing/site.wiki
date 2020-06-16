@@ -1,0 +1,14 @@
+Day 2 summary
+- Day 1 review, show and tell about wikis and Github
+- Web pages with CSS (cascading style sheets)
+- Took quiz
+- Released scores
+- HTML means hyper text markup language
+- teach about HTML. How to do links and images
+- src means source. Can put a link on website
+- find image, save as, put image name in between "" in "brackets" save, and refresh your website
+- don't forget to save when finished with code
+- Inline style: controls how images look, e.g how they align, their size e.t.c
+- Internal style: controls fonts
+- .container: creates margins
+- NOTE: this was not in the class but my brother told me about this website called codepen.io . It helps you find the code for anything you need. It can also help you make your own website.
