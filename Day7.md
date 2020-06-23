@@ -23,3 +23,4 @@ alert(cars[0]); // this will return 'bmw'
 ```
 
 5. Learned how to test conditions
+6. Started making search bars
