@@ -18,5 +18,6 @@ cars = ['bnw', 'ford', 'gnc']; //collection data type is called an array
 4. Using arrays are useful. Instead of having multiple variables, have one!
 E.g
 ```
-students = ['seb', 'pheonix']
+cars = ['bmw','ford','gmc']; // collection data type is called an array
+alert(cars[0]); // this will return 'bmw'
 ```
