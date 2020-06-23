@@ -21,3 +21,6 @@ E.g
 cars = ['bmw','ford','gmc']; // collection data type is called an array
 alert(cars[0]); // this will return 'bmw'
 ```
+
+5. Learned how to test conditions
+E.g.
